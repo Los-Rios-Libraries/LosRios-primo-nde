@@ -37,6 +37,23 @@ nde-logo img {
   height: 50px;
   padding-right: 1rem;
 }
+
+/* banner colors. Limit styles here to colors. Other styles set in component */
+.lr-header-banner {
+background-color: #FFCB13;
+color: #00263D;
+border-bottom-color: #00263D;
+}
+/* link and open-in-new icon color */
+.lr-header-banner a:link, .lr-header-banner a:visited, .lr-header-banner .mat-icon {
+color: #7D1111;
+}
+/* dismiss icon color */
+.lr-header-banner .mdc-button .mat-icon { 
+color: #666;
+}
+
+
 .custom-search-bar-container {
   height: auto !important; align-items: start !important; 
 }
