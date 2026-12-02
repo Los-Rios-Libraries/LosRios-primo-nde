@@ -67,7 +67,9 @@ color: #666;
 .background-overlay {
   display: none;
 }
-
+.main-landing-page {
+  margin-block-end: 60px;
+}
 /* more info label in natural language search */
 .natural-language-search-header-titles a, .natural-language-search-header-titles .material-icons {font-size:14px; margin-top:8px;}
 /* smaller text on showcase carousel,virtual browse, etc to show more words */
