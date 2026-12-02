@@ -1,11 +1,16 @@
 @if (newLink !== '') { 
-    <mat-card class="flex-layout-center-center">
+    <mat-card class="flex-layout-center-center lr-ill">
         <mat-card-content>
-            <p>
+             <div class="flex-row">
+                 <div class="flex-column">
                 <mat-icon>local_shipping</mat-icon>
+                </div>
+                <div class="flex-column">
                 <a [href]="newLink" target="_blank">Request this item via interlibrary loan<mat-icon aria-label="Open in new window">open_in_new</mat-icon>
                 </a>
-            </p>
+                </div>
+             </div>
+             
         </mat-card-content>
     </mat-card>
 }
