@@ -1,3 +1,4 @@
+h2 {margin-bottom:10px !important;}
 .mdc-button:hover, .mdc-button-focus, .mdc-button-active {text-decoration: none;}
 .mdc-button, .mdc-button .mat-icon {color:  var(--main-col-color) !important; border-color:var(--main-col-color) !important;}
  .mat-icon, .mdc-button {transition:all .3s linear;}

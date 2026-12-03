@@ -1,4 +1,4 @@
-
+h2 {margin-bottom:10px !important;}
  .grid-container {
   display: grid;
   grid-template-columns: 1fr; /* Mobile: 1 column */
