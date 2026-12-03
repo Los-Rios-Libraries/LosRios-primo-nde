@@ -107,6 +107,8 @@ nde-record-title .record-title .mat-body-large, .browse-search-item-text h3 {
 .view-it-text h3.package-name:focus, .view-it-text h3.package-name:hover {
   border-bottom:none;
 } 
+/* hide citation icons in brief results only--they show in full display */
+nde-search-results nde-record-citations-and-times-cited {display: none;}
 /* increase collection title font size */
 #collectionTitle {
   font-size: 2rem;

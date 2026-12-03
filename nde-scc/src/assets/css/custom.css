@@ -104,6 +104,9 @@ nde-record-title .record-title .mat-body-large, .browse-search-item-text h3 {
 
 /* hide open-access quick filter, comes up in journal search */
 #quick-filter-open_access {display:none;}
+/* hide citation icons in brief results only--they show in full display */
+nde-search-results nde-record-citations-and-times-cited {display: none;}
+
 /* increase collection title font size */
 #collectionTitle {
   font-size: 2rem;
