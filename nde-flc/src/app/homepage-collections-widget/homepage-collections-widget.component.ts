@@ -2,9 +2,10 @@ import { Component, inject } from '@angular/core';
 import { Router } from '@angular/router';
 import { createFeatureSelector, Store } from '@ngrx/store';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { map } from 'rxjs'; // 1. Imported map operator
+import { map } from 'rxjs';
 import { CollectionItem } from '../shared/models/collection.model';
 import { CachedHttpService } from '../services/cached-http.service';
+// service used to shuffle the array of collections and select a subset of them for display
 import { ArrayUtilsService } from '../services/array-utils.service';
 import { MatIconModule } from '@angular/material/icon';
 import { MatTooltipModule } from '@angular/material/tooltip';
