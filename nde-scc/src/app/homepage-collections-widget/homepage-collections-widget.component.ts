@@ -39,7 +39,7 @@ export class HomepageCollectionsWidgetComponent {
 
   college = VIEW_CONSTANTS.libraryAcronym;
   thumbnailBaseURL = '/view/delivery/thumbnail/01CACCL_LRCCD/';
-  collectionPage = `/collectionDiscovery?vid=${this.currentView}&collectionId=`;
+  collectionPage = `/nde/collectionDiscovery?vid=${this.currentView}&collectionId=`;
   collectionRoot = VIEW_CONSTANTS.collectionRoot;
  
 
