@@ -57,7 +57,11 @@ export class HomepageCollectionsWidgetComponent {
     { initialValue: [] },
   );
 
-  constructor() {  }
+  constructor() {}
+
+  goToCollection(collection: CollectionItem): void {
+    this.navigateToCollection(collection.col_id);
+  }
 
   goToAllCollections(event: Event): void {
     this.navigateToCollection(this.collectionRoot, event);
