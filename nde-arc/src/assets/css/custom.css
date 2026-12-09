@@ -10,7 +10,7 @@ nde-general-search-header {background-image: none !important;background-color: v
  .mat-mdc-unelevated-button:not(:disabled), nde-request-card .mat-mdc-unelevated-button:not(:disabled) {background-color:var(--main-col-color) !important;}
   .search-result-item .mat-mdc-unelevated-button:not(:disabled), stacked-button .mat-mdc-unelevated-button:not(:disabled) {background-color:unset !important;} /* this rule is made necessary by LibKey add-on */
  /* more LibKey overrides */
- .quicklink-button-text, .ti-dropdown-group .mdc-button, .dropdown-group .ti-dropdown-button {color:var(--main-col-color) !important; border-color:var(--main-col-color) !important;}
+ .quicklink-button-text, .ti-dropdown-group .ti-dropdown-button, .dropdown-group .ti-dropdown-button {color:var(--main-col-color) !important; border-color:var(--main-col-color) !important;}
 .with-dropdown:hover, .with-dropdown:focus {background-color:var(--mat-menu-item-hover-state-layer-color, rgba(0, 0, 0, .04));}
  .ti-dropdown-group path {fill: var(--main-col-color) !important; stroke: var(--main-col-color) !important;}
  .with-dropdown .sys-primary path {fill: var(--main-col-color) !important; stroke: var(--main-col-color) !important;}
@@ -53,7 +53,7 @@ nde-logo img {
 }
 
 /* Dismiss icon color */
-.lr-header-banner .mdc-button .mat-icon {
+.lr-header-banner .mat-mdc-button .mat-icon {
   color: #666;
 }
 

@@ -40,7 +40,7 @@ export class DigitalBookLinkComponent {
   openHostLogin(): void {
     // Select NDE's user menu / sign-in element
     const loginBtn: HTMLElement | null = document.querySelector(
-      'nde-login .mdc-button'
+      'nde-login .mat-mdc-button'
     );
     const userArea: HTMLElement | null = document.getElementById('user-area');
 
