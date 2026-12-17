@@ -34,8 +34,10 @@ nde-top-bar .mat-mdc-button:not(:disabled) svg path {color: #fff !important; bor
 .mat-mdc-button[aria-label^="No Online"]:not(:disabled){color:unset !important;} /* correct color of "No Online Access" button that appears in some cases */
 /* larger logo / header */
 nde-logo img {
-  height: 50px;
   padding-right: 1rem;
+}
+.logo-background {
+  height: 50px !important;
 }
 
 /* banner colors. Limit styles here to colors. Other styles set in component */
