@@ -296,7 +296,8 @@ nde-atoz {order:2;}
 .journal-db-full-display .mat-icon + span:has(> .lr-indirect-note) {
   display: none;
 }
-
+/* and in regular search title records */
+nde-search-result-item-container:has(nde-record-title a[id^="record_id_alma991"]) ~ div .mat-icon:has(+ span > .lr-indirect-note), nde-search-result-item-container:has(nde-record-title a[id^="record_id_alma991"]) ~ div .mat-icon + span:has(> .lr-indirect-note) { display:none;}
 
 /* footer */
 footer {
